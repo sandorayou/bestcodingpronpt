@@ -1,0 +1,2 @@
+# bestcodingpronpt
+AIプログラムに使うプロンプト
